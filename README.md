@@ -29,21 +29,19 @@ BIT Mesra ECE '28 · Edge AI & Computer Vision · Intern [@ e-Yantra, IIT Bombay
 
 ### Projects
 
-1. **[eyantra_miraze](https://github.com/manas23sanam/eyantra_miraze)**: Real-time 3D exercise and physiotherapy form tracker, built at e-Yantra, IIT Bombay. Intel RealSense depth camera plus MediaPipe pose estimation, running on a Raspberry Pi behind a smart mirror. Python.
+1. **Mirage** ([mirage-frontend](https://github.com/manas23sanam/mirage-frontend)): A depth-sensing physiotherapy coach. An Intel RealSense D435 feeds MediaPipe pose tracking through a local camera bridge, which streams joint angles over WebSocket to a FastAPI + PostgreSQL backend and a Next.js 14 client. Live form scoring, rep counting and corrective feedback across five rehab exercises, with JWT auth and per-session progress history.
 
-2. **Mirage** — smart fitness mirror: [mirage-3d-mirror](https://github.com/manas23sanam/mirage-3d-mirror), [mirage-frontend](https://github.com/manas23sanam/mirage-frontend) and [mirage_mobile_app](https://github.com/manas23sanam/mirage_mobile_app). On-device computer-vision rep counting and form correction, with a TypeScript frontend and a React Native companion app.
+2. **[eyantra_miraze](https://github.com/manas23sanam/eyantra_miraze)**: Real-time 3D exercise and physiotherapy form tracker, built at e-Yantra, IIT Bombay. Intel RealSense depth camera plus MediaPipe pose estimation, running on a Raspberry Pi behind a smart mirror. Python.
 
-3. **Riyoshi** ([riyoshi-lite](https://github.com/manas23sanam/riyoshi-lite)): Salon-aggregator platform for Ranchi — discovery, booking and slot management. Node/Express with MongoDB and Postgres. 500+ active users.
+3. **[ece_minor](https://github.com/manas23sanam/ece_minor)**: 8085-compatible 8-bit ALU in Verilog, built bottom-up — gate-level full adder, 1-bit ALU slice, two 4-bit slices on a carry chain, rotate unit (RLC/RRC/RAL/RAR), flag generator (S, Z, AC, P, CY) and an S0–S5 FSM controller, with testbenches for each layer.
 
-4. **[ece_minor](https://github.com/manas23sanam/ece_minor)**: 8085-compatible 8-bit ALU in Verilog — bit-slice datapath with an FSM controller. ECE minor project, BIT Mesra.
-
-5. **[EYANTRAIITB](https://github.com/manas23sanam/EYANTRAIITB)**: Exercise dataset and the model-training pipeline behind the form classifier used in Miraze.
+4. **[EYANTRAIITB](https://github.com/manas23sanam/EYANTRAIITB)**: Exercise dataset and the model-training pipeline behind the form classifier used in Miraze.
 
 ### Experience
 
 1. **Intern — e-Yantra, IIT Bombay** *(Summer 2026)*: Built a C++ edge computer-vision engine on Raspberry Pi — BlazePose inference over a V4L2 capture pipeline, hand-optimised with NEON SIMD for real-time pose estimation on-device. Also shipped an on-device CV fitness app in React Native and TensorFlow.js.
 
-2. **Founder — Riyoshi** *(2025 – Present)*: Founded a salon-aggregator startup in Ranchi. Built the booking and discovery backend on Node/Express with MongoDB and Postgres; grew it to 500+ active users.
+2. **Founder — Riyoshi** *(2025 – Present)*: Founded a salon-aggregator startup in Ranchi — discovery, booking and slot management. Built the backend on Node/Express with MongoDB and Postgres; grew it to 500+ active users.
 
 ### Education
 
