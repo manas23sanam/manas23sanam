@@ -44,7 +44,7 @@ manas = {
 ### ⭐ Featured Projects
 
 #### 🧠 [Manas AI](https://github.com/manas23sanam/manas-ai) — Multi-Agent Swarm Orchestrator
-<sub>**Plan · Delegate · Execute · Validate · Synthesize** — turn one complex goal into a live, durable, validated agent swarm</sub>
+<sub>**Plan · Delegate · Execute · Validate · Synthesize** — turn one complex goal into a live, durable, validated agent swarm · Co-built with [Anshu Aman](https://github.com/mightbeanshuu)</sub>
 
 - A **planner** breaks the goal into a task **DAG**; **workers** run ready tasks in parallel, **validators** request focused revisions, and a **synthesizer** writes the final answer — every event rendered live in a **React Flow** graph.
 - **Low / Auto / Max modes** set DAG size (1–8 tasks), revision budget and context caps; mode-specific budgets keep prompt growth bounded as the swarm scales.
